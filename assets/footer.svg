@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="150" viewBox="0 0 1280 150" role="img" aria-label="Animated footer waves">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#070d1a"/>
+      <stop offset="0.5" stop-color="#0c1a30"/>
+      <stop offset="1" stop-color="#070d1a"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#123a63"/>
+      <stop offset="1" stop-color="#071528"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .w1 { animation: slide 15s linear infinite; }
+      .w2 { animation: slide 19s linear infinite reverse; }
+      .w3 { animation: slide 11s linear infinite; }
+      @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-1280px); } }
+      @media (prefers-reduced-motion: reduce) { .w1, .w2, .w3 { animation: none; } }
+    </style>
+  </defs>
+
+  <rect width="1280" height="150" fill="url(#fbg)"/>
+  <text class="sans" x="640" y="42" text-anchor="middle" font-size="16" fill="#94a3b8">Thanks for visiting — let's build something great.</text>
+
+  <g class="w2" fill="#7c3aed" opacity="0.28">
+    <path d="M0 64 C160 24 320 104 640 64 C960 24 1120 104 1280 64 L1280 150 L0 150 Z"/>
+    <path d="M1280 64 C1440 24 1600 104 1920 64 C2240 24 2400 104 2560 64 L2560 150 L1280 150 Z"/>
+  </g>
+  <g class="w1" fill="#0ea5e9" opacity="0.32">
+    <path d="M0 78 C160 38 320 118 640 78 C960 38 1120 118 1280 78 L1280 150 L0 150 Z"/>
+    <path d="M1280 78 C1440 38 1600 118 1920 78 C2240 38 2400 118 2560 78 L2560 150 L1280 150 Z"/>
+  </g>
+  <g class="w3" fill="url(#front)" opacity="0.96">
+    <path d="M0 96 C160 68 320 122 640 96 C960 68 1120 122 1280 96 L1280 150 L0 150 Z"/>
+    <path d="M1280 96 C1440 68 1600 122 1920 96 C2240 68 2400 122 2560 96 L2560 150 L1280 150 Z"/>
+  </g>
+</svg>

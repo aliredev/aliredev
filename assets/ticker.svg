@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="76" viewBox="0 0 1280 76" role="img" aria-label="Tech stack ticker">
+  <defs>
+    <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b1324"/>
+      <stop offset="1" stop-color="#0b1324" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b1324" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0b1324"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="1" y="1" width="1278" height="74" rx="17"/></clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .track { animation: scroll 24s linear infinite; }
+      @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-1660px); } }
+      @media (prefers-reduced-motion: reduce) { .track { animation: none; } }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="1278.5" height="74.5" rx="18" fill="#0b1324"/>
+  <g clip-path="url(#clip)">
+    <g class="track">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="24" cy="38" r="5" fill="#facc15"/>
+      <text class="sans" x="40" y="44" font-size="17" font-weight="600" fill="#e2e8f0">Python</text>
+      <rect x="166" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="190" cy="38" r="5" fill="#2dd4bf"/>
+      <text class="sans" x="206" y="44" font-size="17" font-weight="600" fill="#e2e8f0">FastAPI</text>
+      <rect x="332" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="356" cy="38" r="5" fill="#60a5fa"/>
+      <text class="sans" x="372" y="44" font-size="17" font-weight="600" fill="#e2e8f0">PostgreSQL</text>
+      <rect x="498" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="522" cy="38" r="5" fill="#f87171"/>
+      <text class="sans" x="538" y="44" font-size="17" font-weight="600" fill="#e2e8f0">SQLAlchemy</text>
+      <rect x="664" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="688" cy="38" r="5" fill="#f472b6"/>
+      <text class="sans" x="704" y="44" font-size="17" font-weight="600" fill="#e2e8f0">Pydantic</text>
+      <rect x="830" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="854" cy="38" r="5" fill="#38bdf8"/>
+      <text class="sans" x="870" y="44" font-size="17" font-weight="600" fill="#e2e8f0">Docker</text>
+      <rect x="996" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="1020" cy="38" r="5" fill="#34d399"/>
+      <text class="sans" x="1036" y="44" font-size="17" font-weight="600" fill="#e2e8f0">pytest</text>
+      <rect x="1162" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="1186" cy="38" r="5" fill="#fb923c"/>
+      <text class="sans" x="1202" y="44" font-size="17" font-weight="600" fill="#e2e8f0">Git</text>
+      <rect x="1328" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="1352" cy="38" r="5" fill="#a78bfa"/>
+      <text class="sans" x="1368" y="44" font-size="17" font-weight="600" fill="#e2e8f0">REST APIs</text>
+      <rect x="1494" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="1518" cy="38" r="5" fill="#e879f9"/>
+      <text class="sans" x="1534" y="44" font-size="17" font-weight="600" fill="#e2e8f0">Clean Code</text>
+    </g>
+    <g transform="translate(1660, 0)">
+      <rect x="0" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="24" cy="38" r="5" fill="#facc15"/>
+      <text class="sans" x="40" y="44" font-size="17" font-weight="600" fill="#e2e8f0">Python</text>
+      <rect x="166" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="190" cy="38" r="5" fill="#2dd4bf"/>
+      <text class="sans" x="206" y="44" font-size="17" font-weight="600" fill="#e2e8f0">FastAPI</text>
+      <rect x="332" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="356" cy="38" r="5" fill="#60a5fa"/>
+      <text class="sans" x="372" y="44" font-size="17" font-weight="600" fill="#e2e8f0">PostgreSQL</text>
+      <rect x="498" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="522" cy="38" r="5" fill="#f87171"/>
+      <text class="sans" x="538" y="44" font-size="17" font-weight="600" fill="#e2e8f0">SQLAlchemy</text>
+      <rect x="664" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="688" cy="38" r="5" fill="#f472b6"/>
+      <text class="sans" x="704" y="44" font-size="17" font-weight="600" fill="#e2e8f0">Pydantic</text>
+      <rect x="830" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="854" cy="38" r="5" fill="#38bdf8"/>
+      <text class="sans" x="870" y="44" font-size="17" font-weight="600" fill="#e2e8f0">Docker</text>
+      <rect x="996" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="1020" cy="38" r="5" fill="#34d399"/>
+      <text class="sans" x="1036" y="44" font-size="17" font-weight="600" fill="#e2e8f0">pytest</text>
+      <rect x="1162" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="1186" cy="38" r="5" fill="#fb923c"/>
+      <text class="sans" x="1202" y="44" font-size="17" font-weight="600" fill="#e2e8f0">Git</text>
+      <rect x="1328" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="1352" cy="38" r="5" fill="#a78bfa"/>
+      <text class="sans" x="1368" y="44" font-size="17" font-weight="600" fill="#e2e8f0">REST APIs</text>
+      <rect x="1494" y="14" width="152" height="48" rx="24" fill="#0f1b30" stroke="#1e3a5f"/>
+      <circle cx="1518" cy="38" r="5" fill="#e879f9"/>
+      <text class="sans" x="1534" y="44" font-size="17" font-weight="600" fill="#e2e8f0">Clean Code</text>
+    </g>
+    </g>
+    <rect x="0" y="0" width="70" height="76" fill="url(#fadeL)"/>
+    <rect x="1210" y="0" width="70" height="76" fill="url(#fadeR)"/>
+  </g>
+  <rect x="1" y="1" width="1278" height="74" rx="17" fill="none" stroke="#1e293b"/>
+</svg>

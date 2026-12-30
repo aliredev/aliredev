@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Alireza&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20Python%20%26%20FastAPI&descAlignY=58&descAlign=50" width="100%" alt="Header banner" />
+<img src="assets/banner.svg" width="100%" alt="Alireza — Backend Developer banner" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi+there+%F0%9F%91%8B+I%27m+Alireza;Backend+Developer+%7C+Python+%26+FastAPI;I+enjoy+building+clean+and+reliable+APIs;Always+learning+something+new)](https://git.io/typing-svg)
 
@@ -13,6 +13,10 @@
 - 🌱 Learning more about backend architecture, databases, concurrency and clean code
 - 💬 Ask me about **Python, FastAPI, SQL and REST APIs**
 - ⚡ I believe good software is simple, well-tested and well-documented
+
+<div align="center">
+  <img src="assets/terminal.svg" width="88%" alt="Animated terminal: whoami, focus and git status" />
+</div>
 
 ## 🛠️ Tech Stack
 
@@ -34,6 +38,10 @@
 <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest" />
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 
+</div>
+
+<div align="center">
+  <img src="assets/ticker.svg" width="100%" alt="Scrolling tech stack ticker" />
 </div>
 
 ## 🚀 What I'm Building
@@ -67,5 +75,5 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%" alt="Footer banner" />
+  <img src="assets/footer.svg" width="100%" alt="Animated footer waves" />
 </div>

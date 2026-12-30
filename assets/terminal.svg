@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="332" viewBox="0 0 980 332" role="img" aria-label="Animated terminal: whoami, focus and git status">
+  <defs>
+    <linearGradient id="win" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1729"/>
+      <stop offset="1" stop-color="#081120"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#1e293b" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0.5"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Cascadia Code', Consolas, 'Courier New', monospace; }
+      .sans { font-family: 'Segoe UI', Arial, sans-serif; }
+      .line { opacity: 0; animation-duration: 14s; animation-timing-function: linear; animation-iteration-count: infinite; }
+      .k1 { animation-name: k1; }
+      .k2 { animation-name: k2; }
+      .k3 { animation-name: k3; }
+      .k4 { animation-name: k4; }
+      .k5 { animation-name: k5; }
+      .k6 { animation-name: k6; }
+      .cursor-window { opacity: 0; animation: cursorWindow 14s linear infinite; }
+      .cursor { animation: blink 1s steps(2, start) infinite; }
+      @keyframes k1 { 0%, 2% { opacity: 0; transform: translateX(-10px); } 4%, 92% { opacity: 1; transform: translateX(0); } 96%, 100% { opacity: 0; } }
+      @keyframes k2 { 0%, 8% { opacity: 0; transform: translateX(-10px); } 10%, 92% { opacity: 1; transform: translateX(0); } 96%, 100% { opacity: 0; } }
+      @keyframes k3 { 0%, 20% { opacity: 0; transform: translateX(-10px); } 22%, 92% { opacity: 1; transform: translateX(0); } 96%, 100% { opacity: 0; } }
+      @keyframes k4 { 0%, 28% { opacity: 0; transform: translateX(-10px); } 30%, 92% { opacity: 1; transform: translateX(0); } 96%, 100% { opacity: 0; } }
+      @keyframes k5 { 0%, 42% { opacity: 0; transform: translateX(-10px); } 44%, 92% { opacity: 1; transform: translateX(0); } 96%, 100% { opacity: 0; } }
+      @keyframes k6 { 0%, 50% { opacity: 0; transform: translateX(-10px); } 52%, 93% { opacity: 1; transform: translateX(0); } 97%, 100% { opacity: 0; } }
+      @keyframes cursorWindow { 0%, 52% { opacity: 0; } 54%, 96% { opacity: 1; } 100% { opacity: 0; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .line, .cursor-window { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="978" height="330" rx="18" fill="url(#win)" stroke="url(#edge)" stroke-width="1.5"/>
+  <line x1="1" y1="46" x2="979" y2="46" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="30" cy="24" r="6.5" fill="#ff5f56"/>
+  <circle cx="54" cy="24" r="6.5" fill="#ffbd2e"/>
+  <circle cx="78" cy="24" r="6.5" fill="#27c93f"/>
+  <text class="sans" x="490" y="29" text-anchor="middle" font-size="13" fill="#64748b" letter-spacing="0.5">alireza@github — zsh</text>
+
+  <g class="line k1">
+    <text class="mono" x="34" y="92" font-size="18"><tspan fill="#38bdf8">$</tspan><tspan fill="#e2e8f0"> whoami</tspan></text>
+  </g>
+  <g class="line k2">
+    <text class="mono" x="34" y="130" font-size="18"><tspan fill="#e2e8f0" font-weight="700">alireza</tspan><tspan fill="#94a3b8"> — backend developer</tspan></text>
+  </g>
+  <g class="line k3">
+    <text class="mono" x="34" y="170" font-size="18"><tspan fill="#38bdf8">$</tspan><tspan fill="#e2e8f0"> cat focus.txt</tspan></text>
+  </g>
+  <g class="line k4">
+    <text class="mono" x="34" y="208" font-size="18" fill="#86efac">Python <tspan fill="#475569">·</tspan> FastAPI <tspan fill="#475569">·</tspan> PostgreSQL <tspan fill="#475569">·</tspan> Clean Code</text>
+  </g>
+  <g class="line k5">
+    <text class="mono" x="34" y="248" font-size="18"><tspan fill="#38bdf8">$</tspan><tspan fill="#e2e8f0"> git status</tspan></text>
+  </g>
+  <g class="line k6">
+    <text class="mono" x="34" y="286" font-size="18"><tspan fill="#fbbf24">On branch main</tspan><tspan fill="#94a3b8"> — building reliable APIs</tspan></text>
+  </g>
+
+  <g class="cursor-window">
+    <rect class="cursor" x="452" y="268" width="11" height="22" fill="#38bdf8"/>
+  </g>
+</svg>
